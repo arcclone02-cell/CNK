@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source code\\CNK\\BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|d:\\source code\\cnk\\backend\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|solutionrelative:app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|d:\\source code\\cnk\\backend\\dungcu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|solutionrelative:dungcu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|D:\\source code\\CNK\\BackEnd\\controllers\\dungcucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|solutionrelative:controllers\\dungcucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|D:\\source code\\CNK\\BackEnd\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EB6AB59-CA9C-410F-B533-4F347B229552}|BackEnd.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\source code\\CNK\\BackEnd\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\source code\\CNK\\BackEnd\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T17:42:10.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DungcuController.cs",
+              "DocumentMoniker": "D:\\source code\\CNK\\BackEnd\\Controllers\\DungcuController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DungcuController.cs",
+              "ToolTip": "D:\\source code\\CNK\\BackEnd\\Controllers\\DungcuController.cs",
+              "RelativeToolTip": "Controllers\\DungcuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:42:08.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dungcu.cs",
+              "DocumentMoniker": "D:\\source code\\CNK\\BackEnd\\Dungcu.cs",
+              "RelativeDocumentMoniker": "Dungcu.cs",
+              "ToolTip": "D:\\source code\\CNK\\BackEnd\\Dungcu.cs",
+              "RelativeToolTip": "Dungcu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:37:08.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\source code\\CNK\\BackEnd\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Global.asax.cs",
+              "ToolTip": "D:\\source code\\CNK\\BackEnd\\Global.asax.cs",
+              "RelativeToolTip": "Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:36:20.527Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
