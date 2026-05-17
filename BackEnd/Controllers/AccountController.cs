@@ -11,7 +11,7 @@ namespace BackEnd.Controllers
     [ApiController]
     public class AccountController : ControllerBase
     {
-        private readonly string connectionString = "Server=ADMIN-PC\\SQLEXPRESS;Database=BenhVien;Trusted_Connection=True;TrustServerCertificate=True;";
+        private readonly string connectionString ="Server=localhost;Database=QuanLyKho;Integrated Security=true;Trusted_Connection=True;TrustServerCertificate=True;";
 
         [HttpPost("login")]
         public IActionResult Login([FromBody] LoginRequest request)
