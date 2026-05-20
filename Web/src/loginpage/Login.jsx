@@ -16,14 +16,14 @@ export default function Login() {
 
     // Gọi API login từ backend
     try {
-      const response = await fetch('https://localhost:44312/api/account/login', {
+      const response = await fetch('http://localhost:5198/api/account/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          taiKhoan: account,
-          matKhau: password
+          TaiKhoan: account,
+          MatKhau: password
         })
       });
 
@@ -32,8 +32,10 @@ export default function Login() {
       if (data.success) {
         // Lưu thông tin vào localStorage
         localStorage.setItem('user', JSON.stringify({
-          taiKhoan: account,
-          role: data.role
+          TaiKhoan: account,
+          MatKhau: password,
+          role: data.role,
+          ghiChu: data.ghiChu
         }));
 
         // Điều hướng theo role

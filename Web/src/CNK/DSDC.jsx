@@ -14,7 +14,7 @@ export default function AdminDashboard() {
   // Gọi dữ liệu từ C# Backend khi component được load
   useEffect(() => {
      
-    fetch('https://localhost:44312/api/dungcu')
+    fetch('http://localhost:5198/api/dungcu')
       .then(response => {
         if (!response.ok) {
           throw new Error('Lỗi mạng hoặc API chưa chạy');
