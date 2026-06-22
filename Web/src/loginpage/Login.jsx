@@ -39,12 +39,12 @@ export default function Login() {
         }));
 
         // Điều hướng theo role
+        // Admin = Khoa Chống Nhiễm Khuẩn (CNK) → quản lý dụng cụ
+        // User  = Các khoa lâm sàng → đăng ký mượn dụng cụ
         if (data.role === 'Admin') {
           navigate('/admin');
-        } else if (data.role === 'User') {
-          navigate('/user');
         } else {
-          setError('Role không được hỗ trợ');
+          navigate('/user');
         }
       } else {
         setError(data.message);
